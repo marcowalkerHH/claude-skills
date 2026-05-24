@@ -60,6 +60,8 @@ phases:
     commands:
       - command: "retrospectives:complete-epic"
         definition: commands/project/retrospectives/complete-epic.yaml
+      - command: "retrospectives:complete-sprint"
+        definition: commands/project/retrospectives/complete-sprint.yaml
 
 utilities:
   - command: common-ground

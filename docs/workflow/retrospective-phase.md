@@ -13,6 +13,7 @@ Retrospective closes the loop on an epic. It verifies all work is complete, gene
 | Order | Command | Summary |
 |-------|---------|---------|
 | 1 | `retrospectives:complete-epic` | Verify completion, generate report, close epic, update system description |
+| 2 | `retrospectives:complete-sprint` | Synthesize sprint-level retrospective across all completed epics (optional) |
 
 ## Outputs
 
