@@ -1,0 +1,22 @@
+command: "retrospectives:complete-sprint"
+phase: retrospective
+path: commands/project/retrospectives/complete-sprint.md
+description: docs/workflow/retrospective-complete-sprint.md
+inputs:
+  - name: sprint
+    type: string
+    required: true
+    description: Sprint number or Confluence folder path containing completed epics (e.g., "1" or "/Epics/Complete/Sprint 1/")
+outputs:
+  - name: retrospective-document
+    type: url
+    path: "/Retrospectives/Sprint {sprint}/"
+    description: Published Confluence retrospective covering six review tracks (engineering, QA, security, product, devops, process), action items, metrics, and recommendations
+  - name: retrospective-report
+    type: report
+    description: Sprint retrospective synthesizing data from all completed epics — wins, challenges, action items, patterns, and metrics dashboard
+requires:
+  - documentation
+status: existing
+argument-hint: "<sprint-number-or-folder-path>"
+repeat: false
